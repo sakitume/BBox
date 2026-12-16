@@ -1,1 +1,5 @@
+# Build output and caches
 /site
+/.cache
+# Python virtual environment (created by ./setup.sh)
+/.venv

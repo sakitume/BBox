@@ -1,0 +1,3 @@
+# Python tools for building the guide. Install with ./setup.sh
+zensical==0.1.6
+ghp-import==2.1.0
