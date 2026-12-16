@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -9,22 +11,27 @@
       
       
       
-        <link rel="prev" href="../sidebar/printing-parts.html">
       
       
-        <link rel="next" href="motors.html">
+      
+      
+        
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.5.3, mkdocs-material-9.4.9">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
-        <title>Frame - Sakitume's BBox Project</title>
+        <title>Frame - Sakitume's BBox Printer Project</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.78cf6014.min.css">
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.66234c7e.min.css">
+      
       
       
 
@@ -32,7 +39,7 @@
     
     
       
-        <script src="https://unpkg.com/iframe-worker/shim"></script>
+        <script src="https://unpkg.com/iframe-worker/shim" type="text/javascript"></script>
       
     
     
@@ -40,16 +47,15 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
-    
     
     
   </head>
@@ -58,19 +64,13 @@
     <body dir="ltr">
   
     
-    
-      <script>var palette=__md_get("__palette");if(palette&&"object"==typeof palette.color)for(var key of Object.keys(palette.color))document.body.setAttribute("data-md-color-"+key,palette.color[key])</script>
-    
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#the-frame-is-a-simple-box" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -83,21 +83,22 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../index.html" title="Sakitume&#39;s BBox Project" class="md-header__button md-logo" aria-label="Sakitume's BBox Project" data-md-component="logo">
+    <a href="../index.html" title="Sakitume&#x27;s BBox Printer Project" class="md-header__button md-logo" aria-label="Sakitume's BBox Printer Project" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Sakitume's BBox Project
+            Sakitume's BBox Printer Project
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -111,45 +112,27 @@
     </div>
     
     
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
-        </button>
-      </nav>
+    
+    
       
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Initializing search
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
 </div>
+      
     
-    
+    <div class="md-header__source">
+      
+    </div>
   </nav>
   
 </header>
@@ -175,13 +158,13 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../index.html" title="Sakitume&#39;s BBox Project" class="md-nav__button md-logo" aria-label="Sakitume's BBox Project" data-md-component="logo">
+    <a href="../index.html" title="Sakitume&#x27;s BBox Printer Project" class="md-nav__button md-logo" aria-label="Sakitume's BBox Printer Project" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
-    Sakitume's BBox Project
+    Sakitume's BBox Printer Project
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -191,13 +174,20 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../index.html" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    The BBox
+    
+  
+  The BBox
+
+    
   </span>
+  
   
 
       </a>
@@ -207,6 +197,7 @@
     
       
       
+  
   
   
   
@@ -214,9 +205,15 @@
       <a href="../sidebar/build-overview.html" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Before you start
+    
+  
+  Before you start
+
+    
   </span>
+  
   
 
       </a>
@@ -226,16 +223,23 @@
     
       
       
+  
   
   
   
     <li class="md-nav__item">
-      <a href="../sidebar/whats-needed.html" class="md-nav__link">
+      <a href="../sidebar/parts-to-acquire.html" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    What you'll need
+    
+  
+  Parts to acquire
+
+    
   </span>
+  
   
 
       </a>
@@ -246,24 +250,6 @@
       
       
   
-  
-  
-    <li class="md-nav__item">
-      <a href="../sidebar/sizing.html" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    The sizes of things
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
   
   
   
@@ -271,9 +257,15 @@
       <a href="../sidebar/printing-parts.html" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Printing the parts
+    
+  
+  Printing the parts
+
+    
   </span>
+  
   
 
       </a>
@@ -284,273 +276,25 @@
       
       
   
-  
-    
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
-      
-        
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
-        
-          
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Assembling the BBox
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6">
-            <span class="md-nav__icon md-icon"></span>
-            Assembling the BBox
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-    
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  <span class="md-ellipsis">
-    Frame
-  </span>
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="frame.html" class="md-nav__link md-nav__link--active">
-        
-  
-  <span class="md-ellipsis">
-    Frame
-  </span>
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#the-frame-is-a-simple-box" class="md-nav__link">
-    <span class="md-ellipsis">
-      The frame is a simple box
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#keeping-everything-square" class="md-nav__link">
-    <span class="md-ellipsis">
-      Keeping everything square
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Keeping everything square">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#joining-the-extrusion-pieces" class="md-nav__link">
-    <span class="md-ellipsis">
-      Joining the extrusion pieces
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
   
   
   
     <li class="md-nav__item">
-      <a href="motors.html" class="md-nav__link">
+      <a href="./assembly.html" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    A/B Motors
+    
+  
+  Assembling the BBox
+
+    
   </span>
+  
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="linear-rod-x.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Linear Rod X
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="linear-rail-x.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Linear Rail X
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="bed-platform.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Bed platform
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="dual-leadscrew.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Dual Leadscrew Z
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="dual-belted-Z.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Dual Belted Z
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="toolhead.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Toolhead
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
     </li>
   
 
@@ -560,239 +304,20 @@
   
   
   
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
-        
-          
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Enclosure
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
-            <span class="md-nav__icon md-icon"></span>
-            Enclosure
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
   
     <li class="md-nav__item">
-      <a href="../enclosure/panels.md" class="md-nav__link">
+      <a href="../sidebar/sizing.html" class="md-nav__link">
         
   
-  <span class="md-ellipsis">
-    Panels
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../enclosure/electronics.md" class="md-nav__link">
-        
   
   <span class="md-ellipsis">
-    Electronics
-  </span>
+    
   
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../enclosure/lighting.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Lighting
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
+  The sizes of things
 
     
-      
-      
-  
-  
-  
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
-        
-          
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Klipper
   </span>
   
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
-            <span class="md-nav__icon md-icon"></span>
-            Klipper
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../klipper/host.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    The host computer
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../klipper/kiauh.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Install with KIAUH
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../klipper/config.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Configure
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../klipper/testing.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Testing
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../doc-updates.html" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Doc Updates
-  </span>
   
 
       </a>
@@ -810,43 +335,105 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#the-frame-is-a-simple-box" class="md-nav__link">
+  <a href="#there-are-2-versions-of-a-bbox-printer-frame" class="md-nav__link">
     <span class="md-ellipsis">
-      The frame is a simple box
+      <span class="md-typeset">
+        There are 2 versions of a BBox printer frame
+      </span>
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#keeping-everything-square" class="md-nav__link">
+  <a href="#the-classic-box-frame" class="md-nav__link">
     <span class="md-ellipsis">
-      Keeping everything square
+      <span class="md-typeset">
+        The classic "Box" frame
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Keeping everything square">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#some-videos-to-help-get-you-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Some videos to help get you started
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Some videos to help get you started">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#joining-the-extrusion-pieces" class="md-nav__link">
+  <a href="#building-a-basic-bbox-printer-frame" class="md-nav__link">
     <span class="md-ellipsis">
-      Joining the extrusion pieces
+      <span class="md-typeset">
+        Building a basic BBox printer frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setting-up-the-xy-joiners" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Setting up the X/Y Joiners
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#motor-mounts-and-y-axis-rods-and-bearings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Motor mounts and Y-axis rods and bearings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-x-axis-rods" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The X-axis rods
+      </span>
     </span>
   </a>
   
@@ -854,6 +441,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-x-axis-carriage" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The X-axis carriage
+      </span>
+    </span>
+  </a>
   
 </li>
       
@@ -867,7 +465,9 @@
           
           
             <div class="md-content" data-md-component="content">
+              
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
 
@@ -875,34 +475,46 @@
   <h1>Frame</h1>
 
 <p>TODO: This is only a rough draft and really only contains the beginnings of a proper page about this subject</p>
-<h2 id="the-frame-is-a-simple-box">The frame is a simple box</h2>
+<h2 id="there-are-2-versions-of-a-bbox-printer-frame">There are 2 versions of a BBox printer frame</h2>
+<p>There is the classic "Box" where the printer is enclosed with whiteboard for the sides, top and bottom while the front is a clear plastic door providing excellent visibility.</p>
+<p>Then there is the newer open frame version that provides easy access to all parts of the printer. This revised guide will focus on that as this is the style used for prototyping my various projects, particularly the BBox Rocket (hotend toolchanger).</p>
+<h2 id="the-classic-box-frame">The classic "Box" frame</h2>
 <p>By using 2020 extrusion and enclosing the sides, top and bottom the BBox resembles a tall box. </p>
+<p><img alt="image" src="../images/classic-bbox-frame.jpg" /></p>
 <p>While a basic box made from 2020 extrusion would use 12 pieces (4 for the top square, 4 for the bottom square and 4 vertical
 uprights joining the top and bottom squares) the BBox uses 3 additional pieces of extrusion for a middle section. So in total
 the BBox uses 11 horizontal pieces and 4 vertical pieces. The exact dimensiions of these pieces is described in the section
 of this document titled <a href="../sidebar/sizing.html">The sizes of things</a></p>
-<h2 id="keeping-everything-square">Keeping everything square</h2>
-<p>It is important to ensure that horizontal and vertical members are perpendicular to each other (90 degrees). This is what
-it means to be "square". If your horizontal extrusions are cut to the same exact dimensions, they can actually be a little
-bit off (say 301mm instead of a desired 300mm) and everything will still work fine as long as <strong>they are all the same length</strong>.</p>
-<p>This is why I suggest you assemble the frame on a flat and level surface. A glass or stone countertop is ideal for this.</p>
-<p>TODO: Show pic here</p>
-<p>Okay...now I'm going to mess with your mind. The frame doesn't actually have to be <em>perfectly</em> square all the way around.
-While you should strive for that level of perfection (as it will make everything much easier), it would be more accurate
-to say that certain parts of the frame <strong>must</strong> be parallel to one another. </p>
-<p>For example, the left and right middle horizonal members that the Y-rods lie above must be parallel to one another as well as be
-in the same plane, but the left and right horizoontal members on the top and bottom squares can be off from this ideal by a little bit.
-By ensuring the middle left and right horizontal members are parallel we can be assured the gantry will slide smoothly along Y without
-any binding.</p>
-<p>TODO: Show pic here</p>
-<h3 id="joining-the-extrusion-pieces">Joining the extrusion pieces</h3>
-<p>I would expect that using blind joints would be the optimal method of joining the pieces. You would need to ensure that the
-ends of your pieces were cut perfectly square which one would hope be the case when buying pre-cut extrusion. However I have yet
-to build a BBox using this method as I did not have good luck cutting my ends perfectly square.</p>
-<p>So instead I've used 3-way corner connectors. I have found that these are a little more forgiving and can help you achieve
-squareness even if your extrusion ends are not precisely cut square.</p>
-<p>Lastly it should be possible to use triangular corner connectors at the inner corners of where extrusions meet one another
-at 90 degrees. I have previously built a small 180 build volume printer using this technique with good results.</p>
+<h2 id="some-videos-to-help-get-you-started">Some videos to help get you started</h2>
+<p>I've put together various videos. Some of them are old and some are new.  Some of the newer ones however may have footage from older recordings and show parts that may have changed, or won't apply if you're going to build a BBox Rocket toolchanger.</p>
+<p>These are not complete videos but should hopefully be enough to get you goin.</p>
+<h3 id="building-a-basic-bbox-printer-frame">Building a basic BBox printer frame</h3>
+<p><a href="https://www.youtube.com/watch?v=3tiTTJeslFA"><img alt="Video" src="https://img.youtube.com/vi/3tiTTJeslFA/hqdefault.jpg" /></a></p>
+<h3 id="setting-up-the-xy-joiners">Setting up the X/Y Joiners</h3>
+<p>This is an older video showing how the original (fully enclosed) BBox frame is setup. For the toolchanger alpha we are using the open frame version so you'll skip the first half of this video. Click on this link so you'll be at time 9m13s where I show how the X/Y Joiners are setup for the gantry. Ignore the part about the small piece used for the X endstop as the toolchanger does it differently than original BBox printer.</p>
+<blockquote>
+<p><strong>NOTE: Use Voron style heatset inserts (5mm OD) instead of the 4.6mm OD that are mentioned in this video!!!</strong></p>
+</blockquote>
+<p><a href="https://youtu.be/6Bxyrpj4MJY?t=553"><img alt="Video" src="https://img.youtube.com/vi/6Bxyrpj4MJY/hqdefault.jpg" /></a></p>
+<h3 id="motor-mounts-and-y-axis-rods-and-bearings">Motor mounts and Y-axis rods and bearings</h3>
+<p><a href="https://youtu.be/s8NbzZ_99lw"><img alt="Video" src="https://img.youtube.com/vi/s8NbzZ_99lw/hqdefault.jpg" /></a></p>
+<h3 id="the-x-axis-rods">The X-axis rods</h3>
+<p><a href="https://youtu.be/dYbUKxoNfFo"><img alt="Video" src="https://img.youtube.com/vi/dYbUKxoNfFo/hqdefault.jpg" /></a></p>
+<h2 id="the-x-axis-carriage">The X-axis carriage</h2>
+<p>This one shows (older footage) on how the carriage is assembled and how one of the CoreXY belts is run. </p>
+<blockquote>
+<p><strong>Note: The newer carriage for the  BBox toolchanger is different. It is reversed (so it faces the back) and should also be built with longer LM8LUU bearings (versus the short LM8UU shown in this older footage).</strong></p>
+</blockquote>
+<p><a href="https://youtu.be/3CLnRz06B9w"><img alt="Video" src="https://img.youtube.com/vi/3CLnRz06B9w/hqdefault.jpg" /></a></p>
+
+
+
+
+
+
+
+
+
 
 
 
@@ -913,6 +525,7 @@ at 90 degrees. I have previously built a small 180 build volume printer using th
             </div>
           
           
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
       </main>
@@ -925,8 +538,8 @@ at 90 degrees. I have previously built a small 180 build volume printer using th
   
   
     Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -936,15 +549,23 @@ at 90 degrees. I have previously built a small 180 build volume printer using th
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
     
-    <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.f886a092.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":[],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../assets/javascripts/bundle.6c14ae12.min.js"></script>
+      <script src="../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
     
   </body>

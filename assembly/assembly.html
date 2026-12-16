@@ -1,0 +1,801 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        <link rel="prev" href="../sidebar/printing-parts.html">
+      
+      
+        <link rel="next" href="../sidebar/sizing.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.6">
+    
+    
+      
+        <title>Assembling the BBox - Sakitume's BBox Printer Project</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.66234c7e.min.css">
+      
+      
+      
+
+
+    
+    
+      
+        <script src="https://unpkg.com/iframe-worker/shim" type="text/javascript"></script>
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Sakitume&#x27;s BBox Printer Project" class="md-header__button md-logo" aria-label="Sakitume's BBox Printer Project" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Sakitume's BBox Printer Project
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Assembling the BBox
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Sakitume&#x27;s BBox Printer Project" class="md-nav__button md-logo" aria-label="Sakitume's BBox Printer Project" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Sakitume's BBox Printer Project
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The BBox
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sidebar/build-overview.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Before you start
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sidebar/parts-to-acquire.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Parts to acquire
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sidebar/printing-parts.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Printing the parts
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assembling the BBox
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="assembly.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assembling the BBox
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#there-are-2-versions-of-a-bbox-printer-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        There are 2 versions of a BBox printer frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-classic-box-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The classic "Box" frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-simpler-open-frame-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The simpler open frame version
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#some-videos-to-help-get-you-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Some videos to help get you started
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Some videos to help get you started">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#building-a-basic-bbox-printer-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Building a basic BBox printer frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setting-up-the-xy-joiners" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Setting up the X/Y Joiners
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#motor-mounts-and-y-axis-rods-and-bearings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Motor mounts and Y-axis rods and bearings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-x-axis-rods" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The X-axis rods
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-x-axis-carriage" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The X-axis carriage
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-bbox-rocket-carriage" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The BBox Rocket carriage
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-y-axis-endstop" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The Y-axis endstop
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sidebar/sizing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The sizes of things
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#there-are-2-versions-of-a-bbox-printer-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        There are 2 versions of a BBox printer frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-classic-box-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The classic "Box" frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-simpler-open-frame-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The simpler open frame version
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#some-videos-to-help-get-you-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Some videos to help get you started
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Some videos to help get you started">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#building-a-basic-bbox-printer-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Building a basic BBox printer frame
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setting-up-the-xy-joiners" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Setting up the X/Y Joiners
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#motor-mounts-and-y-axis-rods-and-bearings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Motor mounts and Y-axis rods and bearings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-x-axis-rods" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The X-axis rods
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-x-axis-carriage" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The X-axis carriage
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-bbox-rocket-carriage" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The BBox Rocket carriage
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-y-axis-endstop" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The Y-axis endstop
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="todo-this-is-only-a-rough-draft-and-really-only-contains-the-beginnings-of-a-proper-page-about-this-subject">TODO: This is only a rough draft and really only contains the beginnings of a proper page about this subject</h1>
+<h2 id="there-are-2-versions-of-a-bbox-printer-frame">There are 2 versions of a BBox printer frame</h2>
+<p>There is the classic "Box" where the printer is enclosed with whiteboard for the sides, top and bottom while the front is a clear plastic door providing excellent visibility.</p>
+<p>Then there is the newer open frame version that provides easy access to all parts of the printer. This revised guide will focus on that as this is the style used for prototyping my various projects, particularly the BBox Rocket (hotend toolchanger).</p>
+<h2 id="the-classic-box-frame">The classic "Box" frame</h2>
+<p>By using 2020 extrusion and enclosing the sides, top and bottom the BBox resembles a tall box. </p>
+<p><img alt="image" src="../images/classic-bbox-frame.jpg" /></p>
+<p>While a basic box made from 2020 extrusion would use 12 pieces (4 for the top square, 4 for the bottom square and 4 vertical
+uprights joining the top and bottom squares) the BBox uses 3 additional pieces of extrusion for a middle section. So in total
+the BBox uses 11 horizontal pieces and 4 vertical pieces. The exact dimensiions of these pieces is described in the section
+of this document titled <a href="../sidebar/sizing.html">The sizes of things</a></p>
+<h2 id="the-simpler-open-frame-version">The simpler open frame version</h2>
+<p>This is the version I suggest alpha testers use. It is simpler and uses less parts. It also gives you great access to everything.</p>
+<p><img alt="image" src="../images/open-frame.png" /></p>
+<h2 id="some-videos-to-help-get-you-started">Some videos to help get you started</h2>
+<p>I've put together various videos. Some of them are old and some are new.  Some of the newer ones however may have footage from older recordings and show parts that may have changed, or won't apply if you're going to build a BBox Rocket toolchanger.</p>
+<p>These are not complete videos but should hopefully be enough to get you going.</p>
+<h3 id="building-a-basic-bbox-printer-frame">Building a basic BBox printer frame</h3>
+<p><a href="https://www.youtube.com/watch?v=3tiTTJeslFA"><img alt="Video" src="https://img.youtube.com/vi/3tiTTJeslFA/hqdefault.jpg" /></a></p>
+<h3 id="setting-up-the-xy-joiners">Setting up the X/Y Joiners</h3>
+<p>This is an older video showing how the original (fully enclosed) BBox frame is setup. For the toolchanger alpha we are using the open frame version so you'll skip the first half of this video. Click on this link so you'll be at time 9m13s where I show how the X/Y Joiners are setup for the gantry. Ignore the part about the small piece used for the X endstop as the toolchanger does it differently than original BBox printer.</p>
+<blockquote>
+<p><strong>NOTE: Use Voron style heatset inserts (5mm OD) instead of the 4.6mm OD that are mentioned in this video!!!</strong></p>
+</blockquote>
+<p><a href="https://youtu.be/6Bxyrpj4MJY?t=553"><img alt="Video" src="https://img.youtube.com/vi/6Bxyrpj4MJY/hqdefault.jpg" /></a></p>
+<h3 id="motor-mounts-and-y-axis-rods-and-bearings">Motor mounts and Y-axis rods and bearings</h3>
+<p><a href="https://youtu.be/s8NbzZ_99lw"><img alt="Video" src="https://img.youtube.com/vi/s8NbzZ_99lw/hqdefault.jpg" /></a></p>
+<h3 id="the-x-axis-rods">The X-axis rods</h3>
+<p><a href="https://youtu.be/dYbUKxoNfFo"><img alt="Video" src="https://img.youtube.com/vi/dYbUKxoNfFo/hqdefault.jpg" /></a></p>
+<h2 id="the-x-axis-carriage">The X-axis carriage</h2>
+<p>This one shows (older footage) on how the carriage is assembled and how one of the CoreXY belts is run. </p>
+<blockquote>
+<p><strong>Note: The newer carriage for the  BBox toolchanger is different. It is reversed (so it faces the back) and should also be built with longer LM8LUU bearings (versus the short LM8UU shown in this older footage).</strong></p>
+</blockquote>
+<p><a href="https://youtu.be/3CLnRz06B9w"><img alt="Video" src="https://img.youtube.com/vi/3CLnRz06B9w/hqdefault.jpg" /></a></p>
+<h2 id="the-bbox-rocket-carriage">The BBox Rocket carriage</h2>
+<p>The carriage used for the BBox Rocket is different than the original BBox printer carriage. It is tightly integrated with the X-axis endstop plate and the part cooling fan duct.</p>
+<!-- from a page in a subfolder such as docs/assembly/; drop the ../ in docs/index.md -->
+<video controls playsinline preload="metadata" width="100%">
+  <source src="../images/Carriage-Assembly.mp4" type="video/mp4">
+  <a href="../images/Carriage-Assembly.mp4">Download the video</a>
+</video>
+
+<p>You can just make out the D2F-L endstop microswitch in this picture
+<img alt="image" src="../images/x-axis-endstop.webp" /></p>
+<h2 id="the-y-axis-endstop">The Y-axis endstop</h2>
+<p>The Y-axis endstop is placed on the left side below the front idler. If you look closely you'll see the wires are routed between the D2F-L switchbody and a protrusion on the endstop mount; this is to keep them from flopping around.</p>
+<p><img alt="image" src="../images/y-axis-endstop.webp" /></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":[],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
+      
+    
+  </body>
+</html>
